@@ -41,7 +41,7 @@ Kintrol Alt De Greek:
 > increase the probabilities of the following
 > chances by 1. Resets probabilities after
 > every hand played.
-> 1 in 5: Earn .
+> 1 in 5: Earn $7.
 > 1 in 7: +77 Chips when a 7 is played and scored.
 > 1 in 8: This joker permanently gains X0.14.
 > 1 in 10: Retrigger all scoring cards.
