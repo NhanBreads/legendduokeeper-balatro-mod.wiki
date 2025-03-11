@@ -9,26 +9,26 @@ This wiki only has one page (below) which explains what my jokers currently do.
 -------------------------------
 
 LegendDuoKeeper:
-Rare(?), $8
+Rare(?), $8.
 Joker scores X2 Mult. When a boss blind is selected, summon one of the members. (Must Have Room)
 
 --
 
 Beoulve:
-Uncommon, $6
+Uncommon, $6.
 If played hand has an unscored 2, apply a random seal to it. This joker scores +20 chips for
 every sealed playing card in the full deck.
 
 --
 
 B-B-BonusDale:
-Rare, $6
+Rare, $6.
 Planet cards grant an extra level. For every unique planet card used this run, gain +6 mult.
 
 --
 
 DaleWillFail:
-Rare, $7
+Rare, $7.
 When you play a Four of a Kind, there is a 1 in 6 chance to obtain an ethereal tag. When opening
 spectral packs, this Joker gains X0.25 mult.
 'It's time for my ULTIMATE MOVE!' -Dale
@@ -36,7 +36,7 @@ spectral packs, this Joker gains X0.25 mult.
 --
 
 Kintrol Alt De Greek:
-Rare, $7
+Rare, $7.
 For each scoring 7 in played hand,
 increase the probabilities of the following
 chances by 1. Resets probabilities after
