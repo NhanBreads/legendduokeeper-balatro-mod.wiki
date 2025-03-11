@@ -24,6 +24,7 @@ every sealed playing card in the full deck.
 B-B-BonusDale:
 Rare, $6.
 Planet cards grant an extra level. For every unique planet card used this run, gain +6 mult.
+'BWAAAH!' -Dale
 
 --
 
